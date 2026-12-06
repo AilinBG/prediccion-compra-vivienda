@@ -1,0 +1,51 @@
+{
+    "escenario": "C_entorno",
+    "target": "decision",
+    "variables": [
+        "country",
+        "city",
+        "property_type",
+        "furnishing_status",
+        "garage",
+        "garden",
+        "property_size_sqft",
+        "price",
+        "constructed_year",
+        "previous_owners",
+        "rooms",
+        "bathrooms",
+        "customer_salary",
+        "monthly_expenses",
+        "neighbourhood_rating",
+        "connectivity_score",
+        "legal_cases_on_property",
+        "crime_cases_reported"
+    ],
+    "variables_categoricas": [
+        "country",
+        "city",
+        "property_type",
+        "furnishing_status",
+        "garage",
+        "garden"
+    ],
+    "variables_numericas": [
+        "property_size_sqft",
+        "price",
+        "constructed_year",
+        "previous_owners",
+        "rooms",
+        "bathrooms",
+        "customer_salary",
+        "monthly_expenses",
+        "neighbourhood_rating",
+        "connectivity_score",
+        "legal_cases_on_property",
+        "crime_cases_reported"
+    ],
+    "random_state": 42,
+    "n_train": 140000,
+    "n_val": 20000,
+    "n_test": 40000,
+    "n_features_transformadas": 78
+}
